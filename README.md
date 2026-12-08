@@ -1,26 +1,23 @@
-# Yago Fontanez
+<div align="center">
 
-Fullstack &amp; desktop developer &nbsp;·&nbsp; Bauru, SP &nbsp;🇧🇷
+<img src="./assets/hero.svg" width="100%" alt="terminal: whoami, projects, upstat status, now">
 
-[linkedin](https://www.linkedin.com/in/yagofontanez) &nbsp;·&nbsp; [portfolio](https://yagof-dev.netlify.app) &nbsp;·&nbsp; [twitter](https://twitter.com/yagofontanez) &nbsp;·&nbsp; [email](mailto:dev.yagofontanez@gmail.com)
+[portfolio](https://yagof-dev.netlify.app) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/yagofontanez) &nbsp;·&nbsp; [twitter](https://twitter.com/yagofontanez) &nbsp;·&nbsp; [email](mailto:dev.yagofontanez@gmail.com)
 
----
-
-```
-$ yago --status
-
-  role        fullstack & desktop developer
-  building    DotPilot
-  learning    distributed systems · go internals
-  open to     paid collaborations
-  where       Bauru, SP · GMT-3
-```
+</div>
 
 ---
 
-## yago --projects
+I build software that runs real operations: a CRM for trucking companies, a
+robot that test-buys from online stores, a desktop workspace for AI agents, a way to reach my own
+machines from my phone. Most of it is TypeScript and Go, with Rust and C#
+when the desktop asks for it.
 
-### DotPilot
+---
+
+## `~/projects`
+
+### ▸ [DotPilot](https://dotpilot.online)
 
 CRM for US carriers and trucking companies. Most of the work is in permits:
 the rules for oversize and overweight loads change from state to state, and
@@ -36,36 +33,76 @@ that next to the rest of the operation.
 
 <sub>`react` `node` `postgres` `whatsapp api`</sub>
 
-### UpStat &nbsp;<sub>· shut down</sub>
+### ▸ [UpStat](https://upstat.online)
 
-Uptime monitoring SaaS. Ran in production for a while, then I closed it.
-HTTP checks with p50/p95/p99 latency, status pages with 90 days of history,
-alerts over email, WhatsApp, Discord and SMS, and PIX billing through Asaas.
-It also had a copilot that set up monitors from a plain description, like
-_"monitor my staging API, weekdays only"_.
+A robot that tries to buy from your store every few minutes. It walks the
+real journey (home, product, cart, checkout) on Shopify stores and on
+infoproduct checkouts like Hotmart, Kiwify and Eduzz, and stops at the
+payment screen, so no order is ever placed. When the purchase breaks you get
+a WhatsApp alert with the step that failed, a screenshot of the page and an
+estimate of the sales you're losing.
 
-I published SDKs in JS, Go and Flutter, and an MCP server for Claude.
+Uptime tools only check that the site answers. A store can be up and still
+sell nothing: a broken button, a product marked sold out by mistake, an offer
+switched off. UpStat tests the purchase itself.
 
-<sub>`go` `typescript` `postgres` `docker` `flutter`</sub>
+<sub>`typescript` `node` `react` `postgres` `playwright` `whatsapp api`</sub>
+
+### ▸ [PolyFlow](https://polyflow.online)
+
+A desktop canvas for AI coding agents. Each card is a real terminal running
+Claude Code, Codex, OpenCode or a plain shell; you drag links between them
+and PolyFlow passes context along those links, so one agent writes, another
+reviews and another tests.
+
+```
+  canvas       move, resize, zoom; workspaces keep processes alive
+  flows        writer → reviewer → tester, reviewers only see the diff
+  browser      a live headless chrome card the agents drive via playwright
+  git          ai splits pending changes into commits, you confirm
+  reports      time, tokens and plan usage at the end of every flow
+```
+
+<sub>`tauri` `rust` `react` `typescript` `xterm.js`</sub>
+
+### ▸ [ssh-login](https://devstudy.tech)
+
+Reach your own computers from your phone. Browse folders and open a terminal
+(zsh, PowerShell, Claude Code, Codex) inside the folder you picked, from a
+PWA, over Tailscale.
+
+```
+  phone / laptop  ──── tailscale (wireguard) ────  agent on your computer
+    file explorer         https + websocket          ├─ filesystem api
+    terminal                                         ├─ pty sessions
+    claude chat                                      └─ zsh / pwsh / claude
+```
+
+Sessions live on the computer, so you can close the app and reattach later
+from another device. Claude Code gets its own chat mode built for phones:
+tool calls as cards, edits as diffs, and permission prompts as
+Allow / Deny buttons.
+
+<sub>`go` `react` `vite` `pwa` `tailscale`</sub>
 
 ---
 
-## yago --stack
+## `~/stack`
 
 ```
-  languages   typescript · c# · go · java · php · dart
+  languages   typescript · go · rust · c# · java · php · dart
   frontend    react · next · blazor · vite
-  desktop     .net · wpf · winforms · electron
+  desktop     tauri · .net · wpf · winforms · electron
   mobile      react native · flutter
-  backend     node · .net · fastapi · laravel · spring boot
+  backend     node · go · .net · fastapi · laravel · spring boot
   data        postgresql · sql server · supabase
-  infra       docker · render · netlify
+  infra       docker · render · netlify · tailscale
   glue        n8n · make · resend · asaas · pix
 ```
 
 ---
 
-## yago --open-source
+## `~/open-source`
 
 | package          | registry | what it does              |
 | ---------------- | -------- | ------------------------- |
@@ -74,31 +111,18 @@ I published SDKs in JS, Go and Flutter, and an MCP server for Claude.
 | `upstat-cli`     | go       | single-binary CLI         |
 | `upstat-flutter` | pub.dev  | Flutter SDK               |
 
-All four came out of UpStat and are still published. The MCP server is the
-one worth reading if you want to see a service wired into Claude.
+They come from UpStat's first life as a developer monitoring tool. The MCP
+server is the one worth reading if you want to see a service wired into
+Claude.
 
 ---
 
-## yago --stats
+## `~/stats`
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=yagofontanez&bg_color=00000000&color=e6e6e6&line=00b86b&point=ffffff&area=true&hide_border=true&area_color=00b86b33&hide_title=true">
-  <img alt="commit activity, last 30 days" src="https://github-readme-activity-graph.vercel.app/graph?username=yagofontanez&bg_color=00000000&color=1a1a1a&line=00b86b&point=0a0a0a&area=true&hide_border=true&area_color=00b86b22&hide_title=true">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=yagofontanez&show_icons=true&hide_border=true&bg_color=00000000&title_color=00b86b&text_color=e6e6e6&icon_color=00b86b">
-  <img height="150" alt="github stats" src="https://github-readme-stats.vercel.app/api?username=yagofontanez&show_icons=true&hide_border=true&bg_color=00000000&title_color=00b86b&text_color=1a1a1a&icon_color=00b86b">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=yagofontanez&layout=compact&hide_border=true&bg_color=00000000&title_color=00b86b&text_color=e6e6e6">
-  <img height="150" alt="top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yagofontanez&layout=compact&hide_border=true&bg_color=00000000&title_color=00b86b&text_color=1a1a1a">
-</picture>
+<img src="./assets/stats.svg" width="100%" alt="contributions in the last year, streaks and top languages">
 
 ---
 
-## yago --ping
+## `~/ping`
 
-Email is the fastest way to reach me.
-
-→ &nbsp;[**dev.yagofontanez@gmail.com**](mailto:dev.yagofontanez@gmail.com)
+Email is the fastest way to reach me: **[dev.yagofontanez@gmail.com](mailto:dev.yagofontanez@gmail.com)**
