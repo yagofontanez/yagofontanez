@@ -5,11 +5,11 @@
 <line x1="0.5" y1="36.5" x2="879.5" y2="36.5" stroke="#30363d"/>
 <circle cx="22" cy="18.5" r="6" fill="#ff5f57"/><circle cx="42" cy="18.5" r="6" fill="#febc2e"/><circle cx="62" cy="18.5" r="6" fill="#28c840"/>
 <text x="440" y="23" text-anchor="middle" fill="#8b949e" style="font-size:12px">yago@bauru: ~/stats — zsh</text>
-<text x="860" y="23" text-anchor="end" fill="#8b949e" style="font-size:11px">updated 2026-12-27</text>
+<text x="860" y="23" text-anchor="end" fill="#8b949e" style="font-size:11px">updated 2026-12-28</text>
 <text x="30" y="70" xml:space="preserve"><tspan fill="#00b86b">yago@bauru</tspan> <tspan fill="#58a6ff">~</tspan> <tspan fill="#8b949e">$</tspan> <tspan fill="#f0f6fc">gh stats --last-year</tspan></text>
-<text x="30" y="112" fill="#f0f6fc" style="font-size:26px;font-weight:700">2,147</text>
+<text x="30" y="112" fill="#f0f6fc" style="font-size:26px;font-weight:700">2,155</text>
 <text x="30" y="134" fill="#8b949e" style="font-size:12px">contributions</text>
-<text x="194" y="112" fill="#f0f6fc" style="font-size:26px;font-weight:700">2,134</text>
+<text x="194" y="112" fill="#f0f6fc" style="font-size:26px;font-weight:700">2,142</text>
 <text x="194" y="134" fill="#8b949e" style="font-size:12px">commits</text>
 <text x="358" y="112" fill="#f0f6fc" style="font-size:26px;font-weight:700">1</text>
 <text x="358" y="134" fill="#8b949e" style="font-size:12px">day streak</text>
@@ -88,7 +88,7 @@
 <rect x="186" y="192" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-03-02: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.48s" fill="freeze"/></rect>
 <rect x="186" y="206" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-03-03: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.48s" fill="freeze"/></rect>
 <rect x="186" y="220" width="11" height="11" rx="2" fill="#0e4429" opacity="0"><title>2026-03-04: 2</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.48s" fill="freeze"/></rect>
-<rect x="186" y="234" width="11" height="11" rx="2" fill="#26a641" opacity="0"><title>2026-03-05: 7</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.48s" fill="freeze"/></rect>
+<rect x="186" y="234" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-03-05: 7</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.48s" fill="freeze"/></rect>
 <rect x="186" y="248" width="11" height="11" rx="2" fill="#39d353" opacity="0"><title>2026-03-06: 29</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.48s" fill="freeze"/></rect>
 <rect x="186" y="262" width="11" height="11" rx="2" fill="#39d353" opacity="0"><title>2026-03-07: 23</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.48s" fill="freeze"/></rect>
 <rect x="200" y="178" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-03-08: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.50s" fill="freeze"/></rect>
@@ -109,14 +109,14 @@
 <rect x="228" y="192" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-03-23: 4</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.54s" fill="freeze"/></rect>
 <rect x="228" y="206" width="11" height="11" rx="2" fill="#0e4429" opacity="0"><title>2026-03-24: 1</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.54s" fill="freeze"/></rect>
 <rect x="228" y="220" width="11" height="11" rx="2" fill="#0e4429" opacity="0"><title>2026-03-25: 1</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.54s" fill="freeze"/></rect>
-<rect x="228" y="234" width="11" height="11" rx="2" fill="#26a641" opacity="0"><title>2026-03-26: 7</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.54s" fill="freeze"/></rect>
+<rect x="228" y="234" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-03-26: 7</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.54s" fill="freeze"/></rect>
 <rect x="228" y="248" width="11" height="11" rx="2" fill="#0e4429" opacity="0"><title>2026-03-27: 1</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.54s" fill="freeze"/></rect>
 <rect x="228" y="262" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-03-28: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.54s" fill="freeze"/></rect>
 <rect x="242" y="178" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-03-29: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.56s" fill="freeze"/></rect>
 <rect x="242" y="192" width="11" height="11" rx="2" fill="#26a641" opacity="0"><title>2026-03-30: 9</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.56s" fill="freeze"/></rect>
 <rect x="242" y="206" width="11" height="11" rx="2" fill="#0e4429" opacity="0"><title>2026-03-31: 3</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.56s" fill="freeze"/></rect>
 <rect x="242" y="220" width="11" height="11" rx="2" fill="#39d353" opacity="0"><title>2026-04-01: 24</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.56s" fill="freeze"/></rect>
-<rect x="242" y="234" width="11" height="11" rx="2" fill="#26a641" opacity="0"><title>2026-04-02: 7</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.56s" fill="freeze"/></rect>
+<rect x="242" y="234" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-04-02: 7</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.56s" fill="freeze"/></rect>
 <rect x="242" y="248" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-04-03: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.56s" fill="freeze"/></rect>
 <rect x="242" y="262" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-04-04: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.56s" fill="freeze"/></rect>
 <text x="256" y="170" fill="#8b949e" style="font-size:11px">apr</text>
@@ -151,7 +151,7 @@
 <text x="312" y="170" fill="#8b949e" style="font-size:11px">may</text>
 <rect x="312" y="178" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-05-03: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.66s" fill="freeze"/></rect>
 <rect x="312" y="192" width="11" height="11" rx="2" fill="#26a641" opacity="0"><title>2026-05-04: 10</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.66s" fill="freeze"/></rect>
-<rect x="312" y="206" width="11" height="11" rx="2" fill="#26a641" opacity="0"><title>2026-05-05: 7</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.66s" fill="freeze"/></rect>
+<rect x="312" y="206" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-05-05: 7</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.66s" fill="freeze"/></rect>
 <rect x="312" y="220" width="11" height="11" rx="2" fill="#39d353" opacity="0"><title>2026-05-06: 30</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.66s" fill="freeze"/></rect>
 <rect x="312" y="234" width="11" height="11" rx="2" fill="#39d353" opacity="0"><title>2026-05-07: 20</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.66s" fill="freeze"/></rect>
 <rect x="312" y="248" width="11" height="11" rx="2" fill="#39d353" opacity="0"><title>2026-05-08: 19</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.66s" fill="freeze"/></rect>
@@ -159,7 +159,7 @@
 <rect x="326" y="178" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-05-10: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.68s" fill="freeze"/></rect>
 <rect x="326" y="192" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-05-11: 5</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.68s" fill="freeze"/></rect>
 <rect x="326" y="206" width="11" height="11" rx="2" fill="#26a641" opacity="0"><title>2026-05-12: 11</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.68s" fill="freeze"/></rect>
-<rect x="326" y="220" width="11" height="11" rx="2" fill="#26a641" opacity="0"><title>2026-05-13: 7</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.68s" fill="freeze"/></rect>
+<rect x="326" y="220" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-05-13: 7</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.68s" fill="freeze"/></rect>
 <rect x="326" y="234" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-05-14: 6</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.68s" fill="freeze"/></rect>
 <rect x="326" y="248" width="11" height="11" rx="2" fill="#26a641" opacity="0"><title>2026-05-15: 14</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.68s" fill="freeze"/></rect>
 <rect x="326" y="262" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-05-16: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.68s" fill="freeze"/></rect>
@@ -225,7 +225,7 @@
 <rect x="452" y="192" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-07-13: 4</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.86s" fill="freeze"/></rect>
 <rect x="452" y="206" width="11" height="11" rx="2" fill="#26a641" opacity="0"><title>2026-07-14: 9</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.86s" fill="freeze"/></rect>
 <rect x="452" y="220" width="11" height="11" rx="2" fill="#0e4429" opacity="0"><title>2026-07-15: 2</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.86s" fill="freeze"/></rect>
-<rect x="452" y="234" width="11" height="11" rx="2" fill="#26a641" opacity="0"><title>2026-07-16: 7</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.86s" fill="freeze"/></rect>
+<rect x="452" y="234" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-07-16: 7</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.86s" fill="freeze"/></rect>
 <rect x="452" y="248" width="11" height="11" rx="2" fill="#39d353" opacity="0"><title>2026-07-17: 17</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.86s" fill="freeze"/></rect>
 <rect x="452" y="262" width="11" height="11" rx="2" fill="#0e4429" opacity="0"><title>2026-07-18: 3</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.86s" fill="freeze"/></rect>
 <rect x="466" y="178" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-07-19: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.88s" fill="freeze"/></rect>
@@ -240,7 +240,7 @@
 <rect x="480" y="206" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-07-28: 5</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.90s" fill="freeze"/></rect>
 <rect x="480" y="220" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-07-29: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.90s" fill="freeze"/></rect>
 <rect x="480" y="234" width="11" height="11" rx="2" fill="#26a641" opacity="0"><title>2026-07-30: 8</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.90s" fill="freeze"/></rect>
-<rect x="480" y="248" width="11" height="11" rx="2" fill="#26a641" opacity="0"><title>2026-07-31: 7</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.90s" fill="freeze"/></rect>
+<rect x="480" y="248" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-07-31: 7</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.90s" fill="freeze"/></rect>
 <rect x="480" y="262" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-08-01: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.90s" fill="freeze"/></rect>
 <text x="494" y="170" fill="#8b949e" style="font-size:11px">aug</text>
 <rect x="494" y="178" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-08-02: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="0.92s" fill="freeze"/></rect>
@@ -367,7 +367,7 @@
 <rect x="718" y="262" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-11-28: 5</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.24s" fill="freeze"/></rect>
 <rect x="732" y="178" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-11-29: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.26s" fill="freeze"/></rect>
 <rect x="732" y="192" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-11-30: 6</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.26s" fill="freeze"/></rect>
-<rect x="732" y="206" width="11" height="11" rx="2" fill="#26a641" opacity="0"><title>2026-12-01: 7</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.26s" fill="freeze"/></rect>
+<rect x="732" y="206" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-12-01: 7</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.26s" fill="freeze"/></rect>
 <rect x="732" y="220" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-12-02: 5</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.26s" fill="freeze"/></rect>
 <rect x="732" y="234" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-12-03: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.26s" fill="freeze"/></rect>
 <rect x="732" y="248" width="11" height="11" rx="2" fill="#26a641" opacity="0"><title>2026-12-04: 13</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.26s" fill="freeze"/></rect>
@@ -395,31 +395,32 @@
 <rect x="774" y="248" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-12-25: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.32s" fill="freeze"/></rect>
 <rect x="774" y="262" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-12-26: 6</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.32s" fill="freeze"/></rect>
 <rect x="788" y="178" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-12-27: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.34s" fill="freeze"/></rect>
+<rect x="788" y="192" width="11" height="11" rx="2" fill="#26a641" opacity="0"><title>2026-12-28: 8</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.34s" fill="freeze"/></rect>
 <text x="30" y="201" fill="#8b949e" style="font-size:10px">mon</text>
 <text x="30" y="229" fill="#8b949e" style="font-size:10px">wed</text>
 <text x="30" y="257" fill="#8b949e" style="font-size:10px">fri</text>
 <text x="30" y="322" xml:space="preserve"><tspan fill="#00b86b">yago@bauru</tspan> <tspan fill="#58a6ff">~</tspan> <tspan fill="#8b949e">$</tspan> <tspan fill="#f0f6fc">gh langs --top 6</tspan></text>
 <clipPath id="bar"><rect x="30" y="340" width="820" height="10" rx="5"/></clipPath><g clip-path="url(#bar)">
-<rect x="30" y="340" width="0" height="10" fill="#3178c6"><animate attributeName="width" to="518.0" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
-<rect x="547.9718612130083" y="340" width="0" height="10" fill="#f1e05a"><animate attributeName="width" to="49.6" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
-<rect x="597.5494446856469" y="340" width="0" height="10" fill="#8847B9"><animate attributeName="width" to="44.9" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
-<rect x="642.4928408384832" y="340" width="0" height="10" fill="#3572A5"><animate attributeName="width" to="43.4" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
-<rect x="685.9215754964943" y="340" width="0" height="10" fill="#dea584"><animate attributeName="width" to="43.0" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
-<rect x="728.886371790239" y="340" width="0" height="10" fill="#336790"><animate attributeName="width" to="39.9" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
-<rect x="768.8025254324095" y="340" width="0" height="10" fill="#30363d"><animate attributeName="width" to="81.2" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
+<rect x="30" y="340" width="0" height="10" fill="#3178c6"><animate attributeName="width" to="518.9" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
+<rect x="548.8849971391844" y="340" width="0" height="10" fill="#f1e05a"><animate attributeName="width" to="49.7" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
+<rect x="598.6008463139096" y="340" width="0" height="10" fill="#dea584"><animate attributeName="width" to="44.7" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
+<rect x="643.256509317535" y="340" width="0" height="10" fill="#8847B9"><animate attributeName="width" to="44.4" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
+<rect x="687.6115750136626" y="340" width="0" height="10" fill="#3572A5"><animate attributeName="width" to="42.9" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
+<rect x="730.4718068551811" y="340" width="0" height="10" fill="#336790"><animate attributeName="width" to="39.4" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
+<rect x="769.8654390389711" y="340" width="0" height="10" fill="#30363d"><animate attributeName="width" to="80.1" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
 </g>
 <circle cx="35" cy="372" r="5" fill="#3178c6"/>
-<text x="46" y="376" xml:space="preserve"><tspan fill="#c9d1d9">typescript</tspan> <tspan fill="#8b949e">63.2%</tspan></text>
+<text x="46" y="376" xml:space="preserve"><tspan fill="#c9d1d9">typescript</tspan> <tspan fill="#8b949e">63.3%</tspan></text>
 <circle cx="240" cy="372" r="5" fill="#f1e05a"/>
-<text x="251" y="376" xml:space="preserve"><tspan fill="#c9d1d9">javascript</tspan> <tspan fill="#8b949e">6.0%</tspan></text>
-<circle cx="445" cy="372" r="5" fill="#8847B9"/>
-<text x="456" y="376" xml:space="preserve"><tspan fill="#c9d1d9">elixir</tspan> <tspan fill="#8b949e">5.5%</tspan></text>
-<circle cx="650" cy="372" r="5" fill="#3572A5"/>
-<text x="661" y="376" xml:space="preserve"><tspan fill="#c9d1d9">python</tspan> <tspan fill="#8b949e">5.3%</tspan></text>
-<circle cx="35" cy="396" r="5" fill="#dea584"/>
-<text x="46" y="400" xml:space="preserve"><tspan fill="#c9d1d9">rust</tspan> <tspan fill="#8b949e">5.2%</tspan></text>
+<text x="251" y="376" xml:space="preserve"><tspan fill="#c9d1d9">javascript</tspan> <tspan fill="#8b949e">6.1%</tspan></text>
+<circle cx="445" cy="372" r="5" fill="#dea584"/>
+<text x="456" y="376" xml:space="preserve"><tspan fill="#c9d1d9">rust</tspan> <tspan fill="#8b949e">5.4%</tspan></text>
+<circle cx="650" cy="372" r="5" fill="#8847B9"/>
+<text x="661" y="376" xml:space="preserve"><tspan fill="#c9d1d9">elixir</tspan> <tspan fill="#8b949e">5.4%</tspan></text>
+<circle cx="35" cy="396" r="5" fill="#3572A5"/>
+<text x="46" y="400" xml:space="preserve"><tspan fill="#c9d1d9">python</tspan> <tspan fill="#8b949e">5.2%</tspan></text>
 <circle cx="240" cy="396" r="5" fill="#336790"/>
-<text x="251" y="400" xml:space="preserve"><tspan fill="#c9d1d9">plpgsql</tspan> <tspan fill="#8b949e">4.9%</tspan></text>
+<text x="251" y="400" xml:space="preserve"><tspan fill="#c9d1d9">plpgsql</tspan> <tspan fill="#8b949e">4.8%</tspan></text>
 <circle cx="445" cy="396" r="5" fill="#30363d"/>
-<text x="456" y="400" xml:space="preserve"><tspan fill="#c9d1d9">other</tspan> <tspan fill="#8b949e">9.9%</tspan></text>
+<text x="456" y="400" xml:space="preserve"><tspan fill="#c9d1d9">other</tspan> <tspan fill="#8b949e">9.8%</tspan></text>
 </svg>
