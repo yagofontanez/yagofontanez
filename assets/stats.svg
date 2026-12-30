@@ -5,13 +5,13 @@
 <line x1="0.5" y1="36.5" x2="879.5" y2="36.5" stroke="#30363d"/>
 <circle cx="22" cy="18.5" r="6" fill="#ff5f57"/><circle cx="42" cy="18.5" r="6" fill="#febc2e"/><circle cx="62" cy="18.5" r="6" fill="#28c840"/>
 <text x="440" y="23" text-anchor="middle" fill="#8b949e" style="font-size:12px">yago@bauru: ~/stats — zsh</text>
-<text x="860" y="23" text-anchor="end" fill="#8b949e" style="font-size:11px">updated 2026-12-29</text>
+<text x="860" y="23" text-anchor="end" fill="#8b949e" style="font-size:11px">updated 2026-12-30</text>
 <text x="30" y="70" xml:space="preserve"><tspan fill="#00b86b">yago@bauru</tspan> <tspan fill="#58a6ff">~</tspan> <tspan fill="#8b949e">$</tspan> <tspan fill="#f0f6fc">gh stats --last-year</tspan></text>
-<text x="30" y="112" fill="#f0f6fc" style="font-size:26px;font-weight:700">2,165</text>
+<text x="30" y="112" fill="#f0f6fc" style="font-size:26px;font-weight:700">2,167</text>
 <text x="30" y="134" fill="#8b949e" style="font-size:12px">contributions</text>
-<text x="194" y="112" fill="#f0f6fc" style="font-size:26px;font-weight:700">2,152</text>
+<text x="194" y="112" fill="#f0f6fc" style="font-size:26px;font-weight:700">2,154</text>
 <text x="194" y="134" fill="#8b949e" style="font-size:12px">commits</text>
-<text x="358" y="112" fill="#f0f6fc" style="font-size:26px;font-weight:700">2</text>
+<text x="358" y="112" fill="#f0f6fc" style="font-size:26px;font-weight:700">3</text>
 <text x="358" y="134" fill="#8b949e" style="font-size:12px">day streak</text>
 <text x="522" y="112" fill="#f0f6fc" style="font-size:26px;font-weight:700">12</text>
 <text x="522" y="134" fill="#8b949e" style="font-size:12px">longest streak</text>
@@ -396,32 +396,33 @@
 <rect x="774" y="262" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-12-26: 6</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.32s" fill="freeze"/></rect>
 <rect x="788" y="178" width="11" height="11" rx="2" fill="#161b22" opacity="0"><title>2026-12-27: 0</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.34s" fill="freeze"/></rect>
 <rect x="788" y="192" width="11" height="11" rx="2" fill="#26a641" opacity="0"><title>2026-12-28: 13</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.34s" fill="freeze"/></rect>
-<rect x="788" y="206" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-12-29: 5</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.34s" fill="freeze"/></rect>
+<rect x="788" y="206" width="11" height="11" rx="2" fill="#006d32" opacity="0"><title>2026-12-29: 6</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.34s" fill="freeze"/></rect>
+<rect x="788" y="220" width="11" height="11" rx="2" fill="#0e4429" opacity="0"><title>2026-12-30: 1</title><animate attributeName="opacity" to="1" dur="0.3s" begin="1.34s" fill="freeze"/></rect>
 <text x="30" y="201" fill="#8b949e" style="font-size:10px">mon</text>
 <text x="30" y="229" fill="#8b949e" style="font-size:10px">wed</text>
 <text x="30" y="257" fill="#8b949e" style="font-size:10px">fri</text>
 <text x="30" y="322" xml:space="preserve"><tspan fill="#00b86b">yago@bauru</tspan> <tspan fill="#58a6ff">~</tspan> <tspan fill="#8b949e">$</tspan> <tspan fill="#f0f6fc">gh langs --top 6</tspan></text>
 <clipPath id="bar"><rect x="30" y="340" width="820" height="10" rx="5"/></clipPath><g clip-path="url(#bar)">
-<rect x="30" y="340" width="0" height="10" fill="#3178c6"><animate attributeName="width" to="522.8" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
-<rect x="552.7532654265515" y="340" width="0" height="10" fill="#dea584"><animate attributeName="width" to="50.4" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
-<rect x="603.1432406268199" y="340" width="0" height="10" fill="#f1e05a"><animate attributeName="width" to="47.8" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
-<rect x="650.9727418938046" y="340" width="0" height="10" fill="#8847B9"><animate attributeName="width" to="42.7" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
-<rect x="693.6448616730369" y="340" width="0" height="10" fill="#3572A5"><animate attributeName="width" to="41.1" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
-<rect x="734.793980183356" y="340" width="0" height="10" fill="#336790"><animate attributeName="width" to="37.9" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
-<rect x="772.6929160704574" y="340" width="0" height="10" fill="#30363d"><animate attributeName="width" to="77.3" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
+<rect x="30" y="340" width="0" height="10" fill="#3178c6"><animate attributeName="width" to="519.0" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
+<rect x="549.005273765134" y="340" width="0" height="10" fill="#dea584"><animate attributeName="width" to="58.3" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
+<rect x="607.3022489458751" y="340" width="0" height="10" fill="#f1e05a"><animate attributeName="width" to="47.4" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
+<rect x="654.7025387251679" y="340" width="0" height="10" fill="#8847B9"><animate attributeName="width" to="41.9" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
+<rect x="696.5749774021502" y="340" width="0" height="10" fill="#3572A5"><animate attributeName="width" to="40.4" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
+<rect x="736.9529560530673" y="340" width="0" height="10" fill="#336790"><animate attributeName="width" to="37.2" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
+<rect x="774.1416609279506" y="340" width="0" height="10" fill="#30363d"><animate attributeName="width" to="75.9" dur="0.6s" begin="1.6s" fill="freeze"/></rect>
 </g>
 <circle cx="35" cy="372" r="5" fill="#3178c6"/>
-<text x="46" y="376" xml:space="preserve"><tspan fill="#c9d1d9">typescript</tspan> <tspan fill="#8b949e">63.8%</tspan></text>
+<text x="46" y="376" xml:space="preserve"><tspan fill="#c9d1d9">typescript</tspan> <tspan fill="#8b949e">63.3%</tspan></text>
 <circle cx="240" cy="372" r="5" fill="#dea584"/>
-<text x="251" y="376" xml:space="preserve"><tspan fill="#c9d1d9">rust</tspan> <tspan fill="#8b949e">6.1%</tspan></text>
+<text x="251" y="376" xml:space="preserve"><tspan fill="#c9d1d9">rust</tspan> <tspan fill="#8b949e">7.1%</tspan></text>
 <circle cx="445" cy="372" r="5" fill="#f1e05a"/>
 <text x="456" y="376" xml:space="preserve"><tspan fill="#c9d1d9">javascript</tspan> <tspan fill="#8b949e">5.8%</tspan></text>
 <circle cx="650" cy="372" r="5" fill="#8847B9"/>
-<text x="661" y="376" xml:space="preserve"><tspan fill="#c9d1d9">elixir</tspan> <tspan fill="#8b949e">5.2%</tspan></text>
+<text x="661" y="376" xml:space="preserve"><tspan fill="#c9d1d9">elixir</tspan> <tspan fill="#8b949e">5.1%</tspan></text>
 <circle cx="35" cy="396" r="5" fill="#3572A5"/>
-<text x="46" y="400" xml:space="preserve"><tspan fill="#c9d1d9">python</tspan> <tspan fill="#8b949e">5.0%</tspan></text>
+<text x="46" y="400" xml:space="preserve"><tspan fill="#c9d1d9">python</tspan> <tspan fill="#8b949e">4.9%</tspan></text>
 <circle cx="240" cy="396" r="5" fill="#336790"/>
-<text x="251" y="400" xml:space="preserve"><tspan fill="#c9d1d9">plpgsql</tspan> <tspan fill="#8b949e">4.6%</tspan></text>
+<text x="251" y="400" xml:space="preserve"><tspan fill="#c9d1d9">plpgsql</tspan> <tspan fill="#8b949e">4.5%</tspan></text>
 <circle cx="445" cy="396" r="5" fill="#30363d"/>
-<text x="456" y="400" xml:space="preserve"><tspan fill="#c9d1d9">other</tspan> <tspan fill="#8b949e">9.4%</tspan></text>
+<text x="456" y="400" xml:space="preserve"><tspan fill="#c9d1d9">other</tspan> <tspan fill="#8b949e">9.3%</tspan></text>
 </svg>
